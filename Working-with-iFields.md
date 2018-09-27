@@ -58,6 +58,6 @@ CCSave save = new CCSave
     CVV = cvvToken,
     Exp = ExpirationDate
 };
-Cardknox c = new Cardknox(new CardknoxRequest("ManwaWebSolutIncDev_Test_f76a72d5d15c445099db", "MWS Billing", "1.0"));
+Cardknox c = new Cardknox(new CardknoxRequest("CardknoxKey", "SoftwareName", "SoftwareVersion"));
 CardknoxResponse resp = c.CCSave(save);
 ```
