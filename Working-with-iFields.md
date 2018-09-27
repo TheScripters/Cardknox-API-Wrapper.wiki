@@ -45,7 +45,7 @@ document.addEventListener("DOMContentLoaded", function (event) {
 });
 ```
 
-For the full documentation on styling iFields, please refer to [https://www.cardknox.com/ifields/](https://www.cardknox.com/ifields/). The purpose of this document isn't to document iFields, but only to show how to interact with iFields using that Cardknox API.
+For the full documentation on styling iFields, please refer to [https://www.cardknox.com/ifields/](https://www.cardknox.com/ifields/). The purpose of this document isn't to document iFields, but only to show how to interact with iFields using the Cardknox API.
 
 At this point, any of the Credit Card operations will work.
 
