@@ -1,5 +1,4 @@
 - [[Home|]]
 - [[Quick Start|quick-start]]
     - [[Credit Card]]
-    - [[Check]]
-    - [[Working With iFields|working-with-ifields]]
+        - [[Working With iFields|working-with-ifields]]
