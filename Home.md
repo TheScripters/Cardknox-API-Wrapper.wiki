@@ -4,7 +4,7 @@ API Wrapper for Cardknox Payment Processor written in C#, using .NET Standard 2.
 API Documentation: https://kb.cardknox.com/api
 
 # Progress
-* CREDIT CARD: 23%
+* CREDIT CARD: 100%
 * CHECK (ACH): 0%
 * EBT Food Stamp: 0%
 * EBT Cash Benefits: 0%
