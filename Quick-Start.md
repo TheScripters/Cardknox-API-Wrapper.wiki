@@ -23,8 +23,9 @@ if (resp.HasError)
     throw new Exception(resp.Error);
 
 string transactionId = resp.RefNum; // Always returned regardless of outcome
-string status = resp.Status; // Approved, Declined, Error
-string result = resp.Result; // A, D, E
+StatusType status = resp.Status; // Approved, Declined, Error
+ResultType result = resp.Result; // A, D, E
 string cardNum = resp.MaskedCardNumber; // eg 4xxxxxxxxxxx1111
 string token = resp.Token; // Token returned for use with future transaction.
+CardType cardType = resp.CardType; // Visa, Discover, etc
 ```
