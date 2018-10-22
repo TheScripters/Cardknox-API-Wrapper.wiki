@@ -1,4 +1,5 @@
 - [[Home|]]
 - [[Quick Start|quick-start]]
 - [[API Documentation]]
+    - [[Logging]]
     - [[Working With iFields|working-with-ifields]]
