@@ -9,6 +9,7 @@ The order of preference for the API wrapper:
 
 ```csharp
 using CardknoxApi;
+using CardknoxApi.Operations;
 
 CCSale save = new CCSale
 {
