@@ -2,7 +2,7 @@
 
 ## Automatic Logging
 
-Automatic logging is included. It can be enabled by editing adding the appropriate AppSettings keys:
+Automatic logging is included. It can be enabled by adding the appropriate AppSettings keys:
 
 - `Cardknox.Logging`: `enabled`
 - `Cardknox.LogLocation`: `~/App_Data/Log/cardknox_{0:MMddyyyy}.log`
