@@ -23,19 +23,23 @@ It is possible, beginning in 3.0.2-beta, to implement your own custom logging th
 When implemented, it will look similar to the following:
 
 ```
+using CardknoxApi;
+using CardknoxApi.Operations;
+
 public static void Main()
 {
-    CardknoxApi.Cardknox c = new CardknoxApi.Cardknox(new CardknoxRequest("", "", ""));
+    Cardknox c = new Cardknox(new CardknoxRequest("", "", ""));
     c.RequestStarted += C_RequestStarted;
     c.RequestCompleted += C_RequestCompleted;
+    CardknoxResponse resp = c.CCRefund(new CCRefund());
 }
 
-private void C_RequestStarted(object sender, CardknoxApi.Operations.CardknoxEventArgs e)
+private void C_RequestStarted(object sender, CardknoxEventArgs e)
 {
     // .. custom logging to file or database
 }
 
-private void C_RequestCompleted(object sender, CardknoxApi.Operations.CardknoxEventArgs e)
+private void C_RequestCompleted(object sender, CardknoxEventArgs e)
 {
     // .. custom logging to file or database
 }
