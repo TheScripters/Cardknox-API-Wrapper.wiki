@@ -22,7 +22,7 @@ It is possible, beginning in 3.0.2-beta, to implement your own custom logging th
 
 When implemented, it will look similar to the following:
 
-```
+```csharp
 using CardknoxApi;
 using CardknoxApi.Operations;
 
