@@ -1,6 +1,6 @@
-# Automatic Logging
+***IN DEVELOPMENT***
 
-**In Development**
+## Automatic Logging
 
 Automatic logging is included. It can be enabled by editing adding the appropriate AppSettings keys:
 
@@ -13,3 +13,32 @@ The `Cardknox.LogLocation` key can be app-specific by prepending the `~` charact
 - `Cardknox.LogLocation`: `C:\Temp\Cardknox\{0:MMddyyyy}.log`
 
 If installing from NuGet, the `System.Configuration.ConfigurationManager` package will be added automatically. If installing from source or from the GitHub release, you'll need to install this package yourself.
+
+The sensitive card information (`xCardNum`, `xCVV`, `xExp`, `xMagStripe`, etc) will not be included for PCI compliance reasons.
+
+## Custom Logging
+
+It is possible, beginning in 3.0.2-beta, to implement your own custom logging through the use of the `RequestStarted` and `RequestCompleted` event handlers. Using either of these will ***override and replace*** the internal logging for whichever event is implemented. Implementing both of these events, it will not be necessary to add the keys to the `AppSettings`.
+
+When implemented, it will look similar to the following:
+
+```
+public static void Main()
+{
+    CardknoxApi.Cardknox c = new CardknoxApi.Cardknox(new CardknoxRequest("", "", ""));
+    c.RequestStarted += C_RequestStarted;
+    c.RequestCompleted += C_RequestCompleted;
+}
+
+private void C_RequestStarted(object sender, CardknoxApi.Operations.CardknoxEventArgs e)
+{
+    // .. custom logging to file or database
+}
+
+private void C_RequestCompleted(object sender, CardknoxApi.Operations.CardknoxEventArgs e)
+{
+    // .. custom logging to file or database
+}
+```
+
+`CardknoxEventArgs` contains the property `Results` which is a `ReadOnlyDictionary<string, string>` and is a copy of the data sent to/received from the Cardknox API. The sensitive card information (`xCardNum`, `xCVV`, `xExp`, `xMagStripe`, etc) will not be included for PCI compliance reasons.
