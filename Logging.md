@@ -18,7 +18,7 @@ The sensitive card information (`xCardNum`, `xCVV`, `xExp`, `xMagStripe`, etc) w
 
 ## Custom Logging
 
-It is possible, beginning in 3.0.2-beta, to implement your own custom logging through the use of the `RequestStarted` and `RequestCompleted` event handlers. Using either of these will ***override and replace*** the internal logging for whichever event is implemented. Implementing both of these events, it will not be necessary to add the keys to the `AppSettings`.
+It is possible, beginning in 3.0.2-beta, to implement your own custom logging through the use of the `RequestStarted` and `RequestCompleted` event handlers. Using either of these will ***override and replace*** the internal logging for whichever event is implemented. If implementing both of these events, it will not be necessary to add the keys to `AppSettings`.
 
 When implemented, it will look similar to the following:
 
