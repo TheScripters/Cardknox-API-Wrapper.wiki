@@ -1,5 +1,3 @@
-***IN DEVELOPMENT***
-
 ## Automatic Logging
 
 Automatic logging is included. It can be enabled by adding the appropriate AppSettings keys:
