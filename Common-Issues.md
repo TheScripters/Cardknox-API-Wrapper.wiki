@@ -1,5 +1,7 @@
 ## You must add a reference...
 
+### *Note:* Updating to 4.5 or newer should alleviate this issue as it is now multi-targeted to .NET 4.5 and .NET Standard 2.0.
+
 The error message you see is similar to:
 
 > The type 'Object' is defined in an assembly that is not referenced. You must add a reference to assembly 'netstandard, Version=2.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51'
