@@ -1,5 +1,5 @@
-# Cardknox API Wrapper for .NET Standard
-API Wrapper for Cardknox Payment Processor written in C#, using .NET Standard 2.0.
+# Cardknox API Wrapper for .NET
+API Wrapper for Cardknox Payment Processor written in C#.
 
 API Documentation: https://kb.cardknox.com/api
 
