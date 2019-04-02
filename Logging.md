@@ -10,7 +10,7 @@ The `Cardknox.LogLocation` key can be app-specific by prepending the `~` charact
 - `Cardknox.LogLocation`: `/var/log/cardknox/{0:MMddyyyy}.log`
 - `Cardknox.LogLocation`: `C:\Temp\Cardknox\{0:MMddyyyy}.log`
 
-If installing from NuGet, the `System.Configuration.ConfigurationManager` package will be added automatically. If installing from source or from the GitHub release, you'll need to install this package yourself.
+*For the .NET Standard version only:* if installing from NuGet, the `System.Configuration.ConfigurationManager` package will be added automatically. If installing from source or from the GitHub release, you'll need to install this package yourself.
 
 The sensitive card information (`xCardNum`, `xCVV`, `xExp`, `xMagStripe`, etc) will not be included for PCI compliance reasons.
 
